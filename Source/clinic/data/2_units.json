@@ -1,3 +1,24 @@
 {
-    "units": []
+    "units": [
+        {
+            "household_no": "sladlsad",
+            "name": "1",
+            "sin": "1",
+            "bday": "1",
+            "phoneno": "1",
+            "email": "1",
+            "address": "1",
+            "plateno": "1",
+            "taxno": "1",
+            "groupno": "1",
+            "accountno": "1",
+            "accountnote": "1",
+            "receiverno": "1",
+            "receivernote": "1",
+            "workaddress": "1",
+            "workphone": "1",
+            "workemail": "1",
+            "occupation": "1"
+        }
+    ]
 }

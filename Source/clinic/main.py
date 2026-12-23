@@ -1,5 +1,5 @@
 import sys
-from PyQt6.QtWidgets import QApplication
+from PySide6.QtWidgets import QApplication
 from clinic.controllers.master_controller import MasterController
 from clinic.gui.clinic_gui import ClinicGUI
 

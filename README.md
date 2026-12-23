@@ -1,15 +1,15 @@
 # CRUDManagementApp
 
-##### THIS PROJECT IS STILL ON GOING ##### 
+##### THIS PROJECT IS ON PAUSE -- CURRENTLY NOT FULLY COMPLETE/WORKING ##### 
+#### The project is published for recruitment purposes, this project is not a open source!, all rights reserved by Lutin Software Solutions 2025 ####
+#### Mainly to showcase my file structure and coding style. ####
+
+
 Desktop Building Management App with PyQt6
 
 👥 Developers:
 @ckaan - Caner Kaan Balseven
 
-Disclaimers:
-#### This project was initially based on concepts from SENG265 at University of Victoria but has been heavily modified and expanded to serve as a robust building management system in real world. ####
-
-#### The project is published for recruitment purposes, this project is not a open source!, all rights reserved by Lutin Software Solutions 2025 ####
 
 📌Summary
 This project automates financial and tenant management for building managers, ensuring accurate, transparent, and efficient bookkeeping. With planned features like database support, automated alerts, and web access, it aims to be a complete solution for property management.
@@ -84,15 +84,6 @@ Encrypt sensitive information like SIN and tax numbers.
 Provide export options (CSV, PDF) for financial reports.
 Ensure consistent layouts across different views/pages.
 
-💻 Tech Stack
-The project is built using:
-
-🖥️ Python & PySide6 (Qt) → GUI
-📂 JSON File Storage → Data persistence
-🛠️ Object-Oriented Design → Controllers, DAOs, Entities
-⚡ Logging & Debugging → Error handling & system logs
-🔄 Unit Testing
-
 📌 Features Breakdown
 1️⃣ Dashboard
 Overview of current finances, tenants, and payments.
@@ -109,13 +100,6 @@ Keep track of transactions, loans, and payments.
 5️⃣ Reports & Logs
 Generate audit trails & balance reports.
 Export financial statements in CSV or PDF format.
-
-
-🛠️ Future Improvements
-✅ Database Integration (SQLite/MySQL) instead of JSON storage.
-✅ Role-Based Access Control (RBAC) for different user levels.
-✅ Automated Payment Reminders & Notifications via email/SMS.
-✅ Mobile App Companion for on-the-go access.
 
 
 
